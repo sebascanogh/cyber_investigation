@@ -1,1 +1,2 @@
 Initial firewall logs analysis
+Suspicious port scanning detected
